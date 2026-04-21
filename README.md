@@ -1,8 +1,8 @@
-# 🎯 WordHunt
+ 🎯 WordHunt
 
 An advanced word guessing game built with HTML, CSS, and JavaScript.
 
-## 🚀 Features
+ 🚀 Features
 - Random word generation
 - Hint system
 - Timer countdown
@@ -11,8 +11,8 @@ An advanced word guessing game built with HTML, CSS, and JavaScript.
 - Compliment system 🎉
 - Modern UI
 
-## 🔗 Live Demo
-(Add your link here)
+🔗 Live Demo
+ https://rim-sha47.github.io/wordhunt
 
-## 🛠️ Tech Stack
+ 🛠️ Tech Stack
 HTML | CSS | JavaScript
