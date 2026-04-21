@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>WordHunt 🎯</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🎯 WordHunt</h1>
+
+  <p id="hint">Hint: </p>
+  <p id="wordDisplay"></p>
+
+  <input type="text" id="input" maxlength="1" placeholder="Enter letter" />
+  <button onclick="checkLetter()">Guess</button>
+
+  <p>❤️ Lives: <span id="lives">5</span></p>
+  <p>⏱️ Time: <span id="time">30</span></p>
+</div>
+
+<!-- Popup -->
+<div id="popup" class="popup">
+  <h2 id="resultText"></h2>
+  <button onclick="restartGame()">Play Again</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
